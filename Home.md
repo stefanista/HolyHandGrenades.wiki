@@ -1,0 +1,5 @@
+# Propel Pals
+
+Our team is the HolyHandGrenades
+
+This project is an Augmented Reality Well-being Tracker for the Propel Program at the University of Missouri - Kansas City (UMKC). This application will be a mobile app for iOS and Android phones using the Ionic Framework. The application will feature chat functionality for students of the Propel Program to communicate with each other and with their mentor directly. Augmented Reality will be introduced to have students interact with an avatar and answer daily survey questions. However, if students prefer to not use the augmented reality interface, there will be a form option. Points will be given to students for the surveys they complete as well as for student achievements. Each student will have a user profile to display their points, achievements, and a little information about themselves. Finally, a news section using Twitter will be available to display news and events related to UMKC.
