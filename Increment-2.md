@@ -36,11 +36,28 @@ npm install survey-angular@1.0.6 --save
 
 The above command, performed within the PropelPals directory, installed survey-angular version 1.0.6.
 
+## Augmented Reality Functionality
+
+[A-Frame](https://aframe.io/) is the framework used to incorporate augmented-reality into the application. In order to implement it, its package from npm was installed.
+
+```
+npm install aframe --save
+```
+
+After installing, [Browserify](http://browserify.org/) was used to package the aframe package into a single javascript file into the `www\` directory of the project. Once completed the following code was inserted into `index.html` of the project.
+
+```
+  <!-- aframe.js required for A-Frame apps -->
+  <script src="../www/aframe/aframe.js/aframe-master.js"></script>
+```
+
 # Steps
 
 
 
 # Screenshots
+
+
 
 # Implementation Status Report
 
@@ -70,25 +87,6 @@ A user is able to log in to the application to view their profile. They may edit
 ## Augmented Reality
 * [lobo-tuerto A-Frame Ionic 2](https://github.com/lobo-tuerto/a-frame-ionic2-hello-world)
 * [A-Frame](https://aframe.io/)
+* [Browserify](http://browserify.org/)
 
 ***
-
-## Contact
-
-### Name: DJ Yuhn
-
-ID: 48
-
-email: dygw3@mail.umkc.edu
-
-### Yuxi Mao
-
-ID: 19
-
-email: ymmm7@mail.umkc.edu
-
-### Stephanie Retzke
-
-ID: 31
-
-email: smrhfb@mail.umkc.edu
