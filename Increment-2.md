@@ -42,7 +42,20 @@ The above command, performed within the PropelPals directory, installed survey-a
 
 # Screenshots
 
+# Implementation Status Report
 
+A user is able to log in to the application to view their profile. They may edit the profile and change their photo. the user can click the survey tab and be taken to some surveys and complete them. However, completed surveys still show after completion. The user can also press Survey via AR and be taken to the augmented reality page. Survey functionality on this page is in its infancy and is not tailored to the application specification. The user is able to do the following pertaining to the chat functionality: Send friend requests, accept friend requests, initiate or accept private chats from friends.
+
+# Work To Be Completed
+
+* Implement Augmented Reality Into Surveys
+    * As of right now the user cannot interact with surveys using AR
+* Add Group Chat
+* 'Beautifying' the Application
+    * Have a consistent and appealing user interface
+* Incorporate UMKC Twitter Feed
+* Fix Database Inconsistencies
+* Implement 'Gaming' Features
 
 # Issues
 
