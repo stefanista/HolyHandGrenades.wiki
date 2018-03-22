@@ -44,7 +44,7 @@ The above command, performed within the PropelPals directory, installed survey-a
 npm install aframe --save
 ```
 
-After installing, [Browserify](http://browserify.org/) was used to package the aframe package into a single javascript file into the `www\` directory of the project. Once completed the following code was inserted into `index.html` of the project.
+After installing, [Browserify](http://browserify.org/) was used to package the aframe package into a single javascript file into the `/www/` directory of the project. Once completed the following code was inserted into `index.html` of the project.
 
 ```
   <!-- aframe.js required for A-Frame apps -->
