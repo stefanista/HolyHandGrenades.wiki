@@ -50,11 +50,17 @@ The above command, performed within the PropelPals directory, installed survey-a
 
 # References
 
+## Survey Feature
+* [Abritopach Ionic SurveyJS](https://github.com/abritopach/ionic-surveyjs)
+* [SurveyJS](https://github.com/surveyjs/surveyjs)
 
+## Augmented Reality
+* [lobo-tuerto A-Frame Ionic 2](https://github.com/lobo-tuerto/a-frame-ionic2-hello-world)
+* [A-Frame](https://aframe.io/)
 
 ***
 
-## Information
+## Contact
 
 ### Name: DJ Yuhn
 
