@@ -53,6 +53,14 @@ After installing, [Browserify](http://browserify.org/) was used to package the a
 
 # Steps
 
+Profile:
+1.make a new page, named "profile";
+2.make a profile.ts on "model",add all the value of profile.
+3.make some inputs in profile.html
+4.Add the inputs to the firebase by profile.ts.
+5.Make a div in home.html to show the profile.
+6.Connect the home.ts with the firebase: save the information on "Firebaseobjectobservable",and shows in home.html
+
 
 
 # Screenshots
@@ -88,5 +96,8 @@ A user is able to log in to the application to view their profile. They may edit
 * [lobo-tuerto A-Frame Ionic 2](https://github.com/lobo-tuerto/a-frame-ionic2-hello-world)
 * [A-Frame](https://aframe.io/)
 * [Browserify](http://browserify.org/)
+
+## Profile
+* [make profile](https://www.youtube.com/watch?v=uESqBwFVf1Q)
 
 ***
