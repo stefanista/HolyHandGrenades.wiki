@@ -54,12 +54,19 @@ After installing, [Browserify](http://browserify.org/) was used to package the a
 # Steps
 
 Profile:
+
 1.make a new page, named "profile";
+
 2.make a profile.ts on "model",add all the value of profile.
+
 3.make some inputs in profile.html
+
 4.Add the inputs to the firebase by profile.ts.
+
 5.Make a div in home.html to show the profile.
+
 6.Connect the home.ts with the firebase: save the information on "Firebaseobjectobservable",and shows in home.html
+
 
 
 
