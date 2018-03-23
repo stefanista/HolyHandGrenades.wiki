@@ -106,5 +106,6 @@ A user is able to log in to the application to view their profile. They may edit
 
 ## Profile
 * [make profile](https://www.youtube.com/watch?v=uESqBwFVf1Q)
-
+* FirebaseObjectObservable err](https://github.com/angular/angularfire2/issues/1227
+)
 ***
