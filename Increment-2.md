@@ -51,9 +51,29 @@ After installing, [Browserify](http://browserify.org/) was used to package the a
   <script src="../www/aframe/aframe.js/aframe-master.js"></script>
 ```
 
+Now html files within this application can utilize augmented reality simply by incorporating its tags such as `<a-scene>`.
+
 ***
 
-# Steps
+# Steps and Information
+
+## Surveys
+
+For organizing, several directories were created: survey-home, survey-ar, survey-text, providers, models, interceptors, and components.
+
+The survey-home, survey-ar, and survey-text directories are used to differentiate between the three pages to display the surveys to the user, with survey-home displaying all of the listed surveys, survey-ar displaying the surveys via AR, and survey-text provided the means for the user to respond via text.
+
+The providers directory houses the functionality for surveys and requests. `survey.js` and `api-wrapper.ts` are responsible for HTTP requests for editing surveys and for connecting with the API provided by SurveyJS.
+
+The models directory is responsible for housing the models used to hold the information for the surveys. `survey.model.ts` holds the information of if the user can access the survey, to store the user IP Address, check if the survey is archived, and so on. `survey.results.model.ts` is responsible for handling the output of the results and obtaining the user's answers.
+
+The interceptors directory houses `timing-interceptor.ts` which controls the timeouts for the HTTP Requests.
+
+The components directory houses the files necessary to store a survey as a component to be handled later. It is the structure of the display to the user.
+
+## Augmented Reality
+
+The augmented reality portion was implemented within the `survey-ar` directory. Just to see if the functionality of augmented reality works within ionic, a test case of several different shapes were used. Within the `survey-ar.html` file, they were included as an `<a-scene>`. A-Frame allows for easily adding augmented reality to an application through html, and the accompanying typescript file's code is minimal as application specific code was not yet implemented.
 
 ## Private Chat Functionality
 
