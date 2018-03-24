@@ -128,12 +128,33 @@ Profile:
 
 6.Connect the home.ts with the firebase: save the information on "Firebaseobjectobservable",and shows in home.html
 
-
-
-
 # Screenshots
 
+![Welcome](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Welcome.png)
 
+![Account Create](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Account-Create.png)
+
+![Login](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Login.png)
+
+![Profile](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Profile.png)
+
+![Surveys](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Surveys.png)
+
+![Surveys Question](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Surveys-Question.png)
+
+![Chat](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Chat.png)
+
+![Chat Profiles](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Chat-Profiles.png)
+
+![Chat Add](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Chat-Add.png)
+
+![Chat Friend Request](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Chat-FriendRequest.png)
+
+![Chatting](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Chatting.png)
+
+![AR](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Augmented-Reality.png)
+
+![AR2](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/Augmented-Reality2.png)
 
 # Implementation Status Report
 
@@ -167,6 +188,6 @@ A user is able to log in to the application to view their profile. They may edit
 
 ## Profile
 * [make profile](https://www.youtube.com/watch?v=uESqBwFVf1Q)
-* FirebaseObjectObservable err](https://github.com/angular/angularfire2/issues/1227
+* [FirebaseObjectObservable err](https://github.com/angular/angularfire2/issues/1227
 )
 ***
