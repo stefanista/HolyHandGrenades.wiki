@@ -2,7 +2,7 @@
 
 This application is for the Propel Program at the University of Missouri - Kansas City.
 
-Using the Ionic 3 Framework, Propel Pals will connect the students participating in the Propel Program together via a chat system. The students can construct their profile, and participate in surveys the the Propel Program will send to them to receive feedback on their experiences.
+Using the Ionic 3 Framework, Propel Pals will connect the students participating in the Propel Program together via a chat system. The students can construct their profile, and participate in surveys the Propel Program will send to them to receive feedback on their experiences.
 
 ***
 
