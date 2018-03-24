@@ -51,6 +51,10 @@ After installing, [Browserify](http://browserify.org/) was used to package the a
   <script src="../www/aframe/aframe.js/aframe-master.js"></script>
 ```
 
+***
+
+# Steps
+
 ## Private Chat Functionality
 
 In the register.ts file I created the addUser function that creates the chatusers table.
@@ -112,21 +116,19 @@ The buddychat.ts file gets the messages between the two users using the chat pro
 ![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/buddychatTypescript.JPG)
 
 
-# Steps
+## Profile:
 
-Profile:
+1. Create a new page titled 'profile'.
 
-1.make a new page, named "profile";
+2. In the model directory, make a file named `profile.ts` and all the values for the profile.
 
-2.make a profile.ts on "model",add all the value of profile.
+3. Within `profile.html`, make inputs to show the profile information.
 
-3.make some inputs in profile.html
+4. Using `profile.ts`, add the inputs gathered from the user into the Firebase database.
 
-4.Add the inputs to the firebase by profile.ts.
+5. Make a div in `home.html` to show the profile.
 
-5.Make a div in home.html to show the profile.
-
-6.Connect the home.ts with the firebase: save the information on "Firebaseobjectobservable",and shows in home.html
+6. Connect the `home.ts` with the firebase database and save the information on "Firebaseobjectobservable" and show in `home.html`.
 
 # Screenshots
 
@@ -164,19 +166,25 @@ A user is able to log in to the application to view their profile. They may edit
 ## Tasks
 
 Profile - Yuxi Mao
+
 Surveys and Basic AR - DJ Yuhn
+
 Chat - Stephanie Retzke
 
 ## Approximate Time
 
 Yuxi Mao = 10hrs
+
 DJ Yuhn = 14.5hrs
+
 Stephanie Retzke = 16hrs
 
 ## Contributions
 
 Yuxi Mao = 1/3
+
 DJ Yuhn = 1/3
+
 Stephanie Retzke = 1/3
 
 ***
