@@ -51,6 +51,67 @@ After installing, [Browserify](http://browserify.org/) was used to package the a
   <script src="../www/aframe/aframe.js/aframe-master.js"></script>
 ```
 
+## Private Chat Functionality
+
+In the register.ts file I created the addUser function that creates the chatusers table.
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/addUser.JPG)
+
+Then I created the UserProvider to get the users from the firebase database. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/userProvider.JPG)
+
+It is used by the profiles.ts file to get all of the users and display them for the user. That way they can send friend requests. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/profilesTypescriptDisplay.JPG)
+
+In this file searching through the users and sending friend requests is handled. The searchuser function filters the users and the sendreq function sends requests using the request provider. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/profilestypescriptFunctions.JPG)
+
+The request provider handles updating the firebase database with the sendrequests, getmyrequests, acceptrequest, deleterequest, and getmyfriends functions. 
+
+sendrequests adds the requester and the user being requested to a table called requests. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/sendRequest.JPG)
+
+getmyrequests gets the requests a user has received from requesters. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/getmyrequests.JPG)
+
+acceptrequests adds them to the friends table as friends using their ids. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/acceptrequest.JPG)
+
+deleterequest removes the user and requester from the requests table. 
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/deleterequest.JPG)
+
+getmyfriends  gets the friends of the user from the firebase database.
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/getmyfriends.JPG)
+
+Then the profiles.html displays the users and allows them to search for users and send friend requests.
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/profilesHTML.JPG)
+
+Then I created the Chat Home Page in the chats.html file. The html code shown below is what shows the user their friend requests and friends.
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/chatsHTML.JPG)
+
+In the chats.ts file, the accept function adds a friend to the user's friends list. The ignore function gets rid of the request. And the buddyChat function is called when a user selects a friend to chat with.
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/chatsTypescript.JPG)
+
+The buddychat.html file displays the messages for the user and lets users enter messages.
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/buddychatHTML.JPG)
+
+The buddychat.ts file gets the messages between the two users using the chat provider called chatservice. the scrollto function has the view scroll down to the last message. The addmessage function is called whenever a message is sent it adds it to the view and scrolls the view so the user can see it
+
+![](https://github.com/stefanista/HolyHandGrenades/blob/master/documentation/Increment2/screenshots/buddychatTypescript.JPG)
+
+
 # Steps
 
 Profile:
