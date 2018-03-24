@@ -158,7 +158,28 @@ Profile:
 
 # Implementation Status Report
 
+## Description
 A user is able to log in to the application to view their profile. They may edit the profile and change their photo. the user can click the survey tab and be taken to some surveys and complete them. However, completed surveys still show after completion. The user can also press Survey via AR and be taken to the augmented reality page. Survey functionality on this page is in its infancy and is not tailored to the application specification. The user is able to do the following pertaining to the chat functionality: Send friend requests, accept friend requests, initiate or accept private chats from friends.
+
+## Tasks
+
+Profile - Yuxi Mao
+Surveys and Basic AR - DJ Yuhn
+Chat - Stephanie Retzke
+
+## Approximate Time
+
+Yuxi Mao = 10hrs
+DJ Yuhn = 14.5hrs
+Stephanie Retzke = 16hrs
+
+## Contributions
+
+Yuxi Mao = 1/3
+DJ Yuhn = 1/3
+Stephanie Retzke = 1/3
+
+***
 
 # Work To Be Completed
 
@@ -171,9 +192,11 @@ A user is able to log in to the application to view their profile. They may edit
 * Fix Database Inconsistencies
 * Implement 'Gaming' Features
 
+***
+
 # Issues
 
-
+Small bugs in code. (Example: User can send themselves a friend request).
 
 # References
 
@@ -187,7 +210,13 @@ A user is able to log in to the application to view their profile. They may edit
 * [Browserify](http://browserify.org/)
 
 ## Profile
-* [make profile](https://www.youtube.com/watch?v=uESqBwFVf1Q)
-* [FirebaseObjectObservable err](https://github.com/angular/angularfire2/issues/1227
-)
+* [Ionic 3 Profiles](https://www.youtube.com/watch?v=uESqBwFVf1Q)
+* [FirebaseObjectObservable err](https://github.com/angular/angularfire2/issues/1227)
+
+## Login
+* [Firebase Authentication](https://angularfirebase.com/lessons/angular-firebase-authentication-tutorial-oauth/)
+
+## Chat
+* [Ionic 3 Chat App](https://www.youtube.com/watch?v=BdXaFK9ryq4&list=PLgGjX33Qsw-Hl3xgtqeg4pwlRozPAAA0L&index=1)
+
 ***
