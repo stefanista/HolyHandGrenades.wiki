@@ -40,4 +40,6 @@ Using the Ionic 3 Framework, Propel Pals will connect the students participating
 
 * [Cordova Camera-Preview Help]( https://github.com/cordova-plugin-camera-preview/cordova-plugin-camera-preview/issues/279)
 
+* https://medium.com/@pitipon/a-frame-with-angular-setup-project-5797b2f2a03b
+
 ***
