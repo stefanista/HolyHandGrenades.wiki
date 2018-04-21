@@ -42,6 +42,6 @@ Using the Ionic 3 Framework, Propel Pals will connect the students participating
 
 * [Aframe and Angular Article](https://medium.com/@pitipon/a-frame-with-angular-setup-project-5797b2f2a03b)
 
-* [Aframe NPM Modules]https://www.npmjs.com/~ngokevin
+* [Aframe NPM Modules](https://www.npmjs.com/~ngokevin)
 
 ***
