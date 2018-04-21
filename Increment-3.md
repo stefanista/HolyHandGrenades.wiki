@@ -44,4 +44,6 @@ Using the Ionic 3 Framework, Propel Pals will connect the students participating
 
 * [Aframe NPM Modules](https://www.npmjs.com/~ngokevin)
 
+* [AFrame Testing - SimpleServer](https://stackoverflow.com/questions/17351016/set-up-python-simplehttpserver-on-windows?utm_medium=organic&utm_source=google_rich_qa&utm_campaign=google_rich_qa)
+
 ***
