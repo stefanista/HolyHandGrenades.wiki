@@ -14,6 +14,29 @@ Using the Ionic 3 Framework, Propel Pals will connect the students participating
 
 # Steps and Information
 
+## Group Chat
+
+The groups provider in the groups.ts file is where most of the group related logic is. 
+
+This code below uses Firebase to add the group for a user using their user id and setting them as the owner in the addgroup method. The getmygroups method does what the name implies. It uses a user's id to retrieve the groups they belong to.
+
+The getintogroup method goes into the group and gets the members, the getownership method gets the owner of the group, and getgroupimage gets the group's image. 
+
+The addmember and deletemember do what their names imply. They add or remove members from the database and by doing so from the group.
+
+The leavegroup method allows members to remove themselves from the group by removing their reference from the database. The deletegroup method allows the owner to delete the group, removing the group reference from the database and from all of the member's group lists. 
+
+Below is just a snippet of the addgroupmsg method. At first it creates the msg and adds it to the msgboard of the user who sent it. Then it goes through each member's "msgboard" and adds the message sent to it so that they all have a copy of it and it can be presented in the view by calling the postmsgs method. 
+
+The getgroupmsgs method goes to a user's msgboard and retrieve their messages stored there.
+
+The postmsgs method adds the message to a group member's msgboard.
+
+
+All of these provider methods are called by the typescript file and used by the view. 
+
+Two special methods in the groupchat.ts file are the presentOwnerSheet and presentMemberSheet methods. They display a different menu for the owner and members because an owner has more abilities. They may add or remove members, and delete the group if they wish. While members may only leave a group. 
+
 # Screenshots
 
 # Implementation Status Report
@@ -35,6 +58,8 @@ Using the Ionic 3 Framework, Propel Pals will connect the students participating
 ***
 
 # References
+
+[Group Chat Tutorial](https://www.youtube.com/watch?v=8ShGJf1GGkU&index=10&list=PLgGjX33Qsw-Hl3xgtqeg4pwlRozPAAA0L)
 
 ## Augmented Reality
 
