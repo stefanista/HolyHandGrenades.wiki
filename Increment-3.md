@@ -33,7 +33,7 @@ The addmember and deletemember do what their names imply. They add or remove mem
 
 The leavegroup method allows members to remove themselves from the group by removing their reference from the database. The deletegroup method allows the owner to delete the group, removing the group reference from the database and from all of the member's group lists. 
 
-https://github.com/stefanista/HolyHandGrenades/blob/images/documentation/Increment3/leaveOrDeleteGroup.JPG
+![](https://github.com/stefanista/HolyHandGrenades/blob/images/documentation/Increment3/leaveOrDeleteGroup.JPG)
 
 Below is just a snippet of the addgroupmsg method. At first it creates the msg and adds it to the msgboard of the user who sent it. Then it goes through each member's "msgboard" and adds the message sent to it so that they all have a copy of it and it can be presented in the view by calling the postmsgs method. 
 
