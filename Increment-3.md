@@ -59,16 +59,17 @@ Two special methods in the groupchat.ts file are the presentOwnerSheet and prese
 on the register page, user need to input hobby about likes also.
 And add a Pull-down Menu to let users select a role.
 
-`https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/2.PNG`
+![](https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/2.PNG)
 
-`https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/3.PNG`
+![](https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/3.PNG)
 
 On the home, change the path of profile. Create a array to save data.
 And for the three different role, the home page will shows different icon, the page will also alert "HELLO+role"
 
-`https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/1.PNG`
+![](https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/1.PNG)
 
-`https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/4.png`
+![](https://github.com/stefanista/HolyHandGrenades/blob/Final-profile/Document/4.PNG)
+
 
 
 
